@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | FitZone</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">FZ</span>
+        <span>FITZONE</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="services.html" >Services</a></li>
+        <li><a href="schedule.html" >Schedule</a></li>
+        <li><a href="contact.html" >Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn btn-white btn-sm" data-open-modal data-plan="Pro Access (PKR 13,500/mo)">Join Now</button>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+  <section class="page-header">
+    <div class="container">
+      <span class="eyebrow">Our Identity</span>
+      <h1>Story &amp; Mission</h1>
+      <p>Built by coaches who value discipline, clean design, and measurable results.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2">
+      <div class="image-stack">
+        <img src="images/story-floor.jpg" alt="FitZone Strength Floor">
+        <div class="image-caption">Est. 2019</div>
+      </div>
+      <div>
+        <span class="eyebrow eyebrow-dark">Our Story</span>
+        <h2 style="font-size:2.6rem;margin-bottom:16px;">No Distractions. Just Work.</h2>
+        <p style="color:var(--text-muted);margin-bottom:16px;">FitZone opened in 2019 as a focused barbell studio with six competition racks and a small circle of committed lifters. Today, it brings strength training, metabolic conditioning, and mobility together under one monochrome roof.</p>
+        <p style="color:var(--text-muted);margin-bottom:24px;">Our mission is straightforward: keep the equipment immaculate, keep the coaching evidence-based, and maintain an atmosphere where consistency thrives.</p>
+        <a href="services.html" class="btn btn-black">View Services</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="modal-backdrop" id="joinModal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <span class="eyebrow eyebrow-dark">Membership</span>
+      <h2 style="font-size:2rem;margin-bottom:18px;">Start Your Membership</h2>
+      <form id="modalForm" novalidate>
+        <div class="form-group">
+          <label for="modalPlan">Selected Plan</label>
+          <select id="modalPlan">
+            <option value="Essential (PKR 8,000/mo)">Essential (PKR 8,000/mo)</option>
+            <option value="Pro Access (PKR 13,500/mo)">Pro Access (PKR 13,500/mo)</option>
+            <option value="Elite 1-on-1 (PKR 25,000/mo)">Elite 1-on-1 (PKR 25,000/mo)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="modalName">Full Name</label>
+          <input type="text" id="modalName" placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label for="modalEmail">Email Address</label>
+          <input type="email" id="modalEmail" placeholder="you@example.com">
+        </div>
+        <button type="submit" class="btn btn-black" style="width:100%;">Confirm Request</button>
+        <div id="modalSuccess" class="form-success"></div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-bar">
+      <a href="index.html" class="footer-brand">FITZONE</a>
+      <div class="footer-copy">&copy; 2026 FitZone</div>
+    </div>
+  </footer>
+  <button id="backToTop" aria-label="Back to top" title="Back to top">&#8593;</button>
+  <script src="js/script.js"></script>
+</body>
+</html>

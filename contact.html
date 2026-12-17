@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | FitZone</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">FZ</span>
+        <span>FITZONE</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="about.html" >About</a></li>
+        <li><a href="services.html" >Services</a></li>
+        <li><a href="schedule.html" >Schedule</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn btn-white btn-sm" data-open-modal data-plan="Pro Access (PKR 13,500/mo)">Join Now</button>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+  <section class="page-header">
+    <div class="container">
+      <span class="eyebrow">Connect</span>
+      <h1>Contact FitZone</h1>
+      <p>Questions about memberships, personal training, or trial passes? Reach out directly.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2" style="align-items:start;">
+      <div>
+        <span class="eyebrow eyebrow-dark">Message Us</span>
+        <h2 style="font-size:2.3rem;margin-bottom:22px;">Validated Contact Form</h2>
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" placeholder="Your full name">
+            <span class="error-text" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" placeholder="you@example.com">
+            <span class="error-text" id="emailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number (Optional)</label>
+            <input type="tel" id="phone" placeholder="+92 300 0000000">
+            <span class="error-text" id="phoneError"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" rows="4" placeholder="Tell us about your fitness goals..."></textarea>
+            <span class="error-text" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn-black">Send Message</button>
+          <div id="formSuccess" class="form-success"></div>
+        </form>
+      </div>
+
+      <div>
+        <div class="contact-info-box">
+          <h3 style="font-size:1.65rem;">Studio Details</h3>
+          <p>
+            <strong>Phone:</strong> +92 51 555 0194<br>
+            <strong>Email:</strong> hello@fitzoneclub.com<br>
+            <strong>Hours:</strong> Mon–Fri 6 AM – 10 PM | Sat–Sun 7 AM – 8 PM
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="modal-backdrop" id="joinModal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <span class="eyebrow eyebrow-dark">Membership</span>
+      <h2 style="font-size:2rem;margin-bottom:18px;">Start Your Membership</h2>
+      <form id="modalForm" novalidate>
+        <div class="form-group">
+          <label for="modalPlan">Selected Plan</label>
+          <select id="modalPlan">
+            <option value="Essential (PKR 8,000/mo)">Essential (PKR 8,000/mo)</option>
+            <option value="Pro Access (PKR 13,500/mo)">Pro Access (PKR 13,500/mo)</option>
+            <option value="Elite 1-on-1 (PKR 25,000/mo)">Elite 1-on-1 (PKR 25,000/mo)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="modalName">Full Name</label>
+          <input type="text" id="modalName" placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label for="modalEmail">Email Address</label>
+          <input type="email" id="modalEmail" placeholder="you@example.com">
+        </div>
+        <button type="submit" class="btn btn-black" style="width:100%;">Confirm Request</button>
+        <div id="modalSuccess" class="form-success"></div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-bar">
+      <a href="index.html" class="footer-brand">FITZONE</a>
+      <div class="footer-copy">&copy; 2026 FitZone</div>
+    </div>
+  </footer>
+  <button id="backToTop" aria-label="Back to top" title="Back to top">&#8593;</button>
+  <script src="js/script.js"></script>
+</body>
+</html>

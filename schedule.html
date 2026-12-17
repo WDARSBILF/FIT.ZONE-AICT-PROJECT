@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekly Schedule | FitZone</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">FZ</span>
+        <span>FITZONE</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="about.html" >About</a></li>
+        <li><a href="services.html" >Services</a></li>
+        <li><a href="schedule.html" class="active">Schedule</a></li>
+        <li><a href="contact.html" >Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn btn-white btn-sm" data-open-modal data-plan="Pro Access (PKR 13,500/mo)">Join Now</button>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+  <section class="page-header">
+    <div class="container">
+      <span class="eyebrow">Bonus Page</span>
+      <h1>Weekly Class Timetable</h1>
+      <p>Filter by discipline and reserve your spot directly (saved automatically in your browser).</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All Classes</button>
+        <button class="filter-btn" data-filter="strength">Strength</button>
+        <button class="filter-btn" data-filter="cardio">Cardio &amp; HIIT</button>
+        <button class="filter-btn" data-filter="yoga">Yoga &amp; Mobility</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Monday</th>
+              <th>Tuesday</th>
+              <th>Wednesday</th>
+              <th>Thursday</th>
+              <th>Friday</th>
+              <th>Saturday</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>07:00 AM</strong></td>
+              <td class="class-cell" data-type="strength"><span class="class-name">Barbell Strength</span><span class="class-meta">Marcus</span><br><button class="book-mini" data-class-id="mon-7">Reserve Spot</button></td>
+              <td class="class-cell" data-type="cardio"><span class="class-name">HIIT Burn</span><span class="class-meta">Sara</span><br><button class="book-mini" data-class-id="tue-7">Reserve Spot</button></td>
+              <td class="class-cell" data-type="strength"><span class="class-name">Barbell Strength</span><span class="class-meta">Marcus</span><br><button class="book-mini" data-class-id="wed-7">Reserve Spot</button></td>
+              <td class="class-cell" data-type="cardio"><span class="class-name">HIIT Burn</span><span class="class-meta">Sara</span><br><button class="book-mini" data-class-id="thu-7">Reserve Spot</button></td>
+              <td class="class-cell" data-type="strength"><span class="class-name">Full Body Lift</span><span class="class-meta">Marcus</span><br><button class="book-mini" data-class-id="fri-7">Reserve Spot</button></td>
+              <td class="class-cell" data-type="yoga"><span class="class-name">Weekend Flow</span><span class="class-meta">Daniel</span><br><button class="book-mini" data-class-id="sat-7">Reserve Spot</button></td>
+            </tr>
+            <tr>
+              <td><strong>09:30 AM</strong></td>
+              <td class="class-cell" data-type="yoga"><span class="class-name">Mobility Lab</span><span class="class-meta">Daniel</span><br><button class="book-mini" data-class-id="mon-9">Reserve Spot</button></td>
+              <td class="class-cell" data-type="strength"><span class="class-name">Kettlebell Core</span><span class="class-meta">Marcus</span><br><button class="book-mini" data-class-id="tue-9">Reserve Spot</button></td>
+              <td class="class-cell" data-type="yoga"><span class="class-name">Vinyasa Yoga</span><span class="class-meta">Daniel</span><br><button class="book-mini" data-class-id="wed-9">Reserve Spot</button></td>
+              <td class="class-cell" data-type="strength"><span class="class-name">Kettlebell Core</span><span class="class-meta">Marcus</span><br><button class="book-mini" data-class-id="thu-9">Reserve Spot</button></td>
+              <td class="class-cell" data-type="yoga"><span class="class-name">Stretch &amp; Reset</span><span class="class-meta">Daniel</span><br><button class="book-mini" data-class-id="fri-9">Reserve Spot</button></td>
+              <td class="class-cell" data-type="cardio"><span class="class-name">MetCon Team</span><span class="class-meta">Sara</span><br><button class="book-mini" data-class-id="sat-9">Reserve Spot</button></td>
+            </tr>
+            <tr>
+              <td><strong>05:30 PM</strong></td>
+              <td class="class-cell" data-type="cardio"><span class="class-name">Conditioning</span><span class="class-meta">Sara</span><br><button class="book-mini" data-class-id="mon-17">Reserve Spot</button></td>
+              <td class="class-cell" data-type="strength"><span class="class-name">Upper Power</span><span class="class-meta">Marcus</span><br><button class="book-mini" data-class-id="tue-17">Reserve Spot</button></td>
+              <td class="class-cell" data-type="cardio"><span class="class-name">Sprint &amp; Sled</span><span class="class-meta">Sara</span><br><button class="book-mini" data-class-id="wed-17">Reserve Spot</button></td>
+              <td class="class-cell" data-type="strength"><span class="class-name">Lower Power</span><span class="class-meta">Marcus</span><br><button class="book-mini" data-class-id="thu-17">Reserve Spot</button></td>
+              <td class="class-cell" data-type="cardio"><span class="class-name">Friday Circuit</span><span class="class-meta">Sara</span><br><button class="book-mini" data-class-id="fri-17">Reserve Spot</button></td>
+              <td>&mdash;</td>
+            </tr>
+            <tr>
+              <td><strong>07:00 PM</strong></td>
+              <td class="class-cell" data-type="strength"><span class="class-name">Hypertrophy Club</span><span class="class-meta">Marcus</span><br><button class="book-mini" data-class-id="mon-19">Reserve Spot</button></td>
+              <td class="class-cell" data-type="yoga"><span class="class-name">Evening Yoga</span><span class="class-meta">Daniel</span><br><button class="book-mini" data-class-id="tue-19">Reserve Spot</button></td>
+              <td class="class-cell" data-type="strength"><span class="class-name">Hypertrophy Club</span><span class="class-meta">Marcus</span><br><button class="book-mini" data-class-id="wed-19">Reserve Spot</button></td>
+              <td class="class-cell" data-type="yoga"><span class="class-name">Mobility &amp; Breath</span><span class="class-meta">Daniel</span><br><button class="book-mini" data-class-id="thu-19">Reserve Spot</button></td>
+              <td class="class-cell" data-type="yoga"><span class="class-name">Recovery Flow</span><span class="class-meta">Daniel</span><br><button class="book-mini" data-class-id="fri-19">Reserve Spot</button></td>
+              <td>&mdash;</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <div class="modal-backdrop" id="joinModal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <span class="eyebrow eyebrow-dark">Membership</span>
+      <h2 style="font-size:2rem;margin-bottom:18px;">Start Your Membership</h2>
+      <form id="modalForm" novalidate>
+        <div class="form-group">
+          <label for="modalPlan">Selected Plan</label>
+          <select id="modalPlan">
+            <option value="Essential (PKR 8,000/mo)">Essential (PKR 8,000/mo)</option>
+            <option value="Pro Access (PKR 13,500/mo)">Pro Access (PKR 13,500/mo)</option>
+            <option value="Elite 1-on-1 (PKR 25,000/mo)">Elite 1-on-1 (PKR 25,000/mo)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="modalName">Full Name</label>
+          <input type="text" id="modalName" placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label for="modalEmail">Email Address</label>
+          <input type="email" id="modalEmail" placeholder="you@example.com">
+        </div>
+        <button type="submit" class="btn btn-black" style="width:100%;">Confirm Request</button>
+        <div id="modalSuccess" class="form-success"></div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-bar">
+      <a href="index.html" class="footer-brand">FITZONE</a>
+      <div class="footer-copy">&copy; 2026 FitZone</div>
+    </div>
+  </footer>
+  <button id="backToTop" aria-label="Back to top" title="Back to top">&#8593;</button>
+  <script src="js/script.js"></script>
+</body>
+</html>

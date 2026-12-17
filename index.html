@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | FitZone</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">FZ</span>
+        <span>FITZONE</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html" >About</a></li>
+        <li><a href="services.html" >Services</a></li>
+        <li><a href="schedule.html" >Schedule</a></li>
+        <li><a href="contact.html" >Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn btn-white btn-sm" data-open-modal data-plan="Pro Access (PKR 13,500/mo)">Join Now</button>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="eyebrow">Strength &bull; Conditioning &bull; Mobility</span>
+        <h1>Train Hard. Stay Minimal. Built To Last.</h1>
+        <p>No neon noise. No crowded gimmicks. Just calibrated iron, sharp coaching, and a focused environment built for measurable progress.</p>
+        <div class="hero-cta">
+          <a href="services.html" class="btn btn-white">Explore Plans</a>
+          <a href="schedule.html" class="btn btn-outline-light">Weekly Schedule</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-watermark">FITZONE</div>
+  </section>
+
+  <div class="overlap-strip">
+    <div class="container">
+      <div class="strip-grid">
+        <div class="strip-item">
+          <span class="strip-num">01</span>
+          <h3>Progression</h3>
+          <p>Structured barbell and hypertrophy blocks built for steady strength gains.</p>
+        </div>
+        <div class="strip-item">
+          <span class="strip-num">02</span>
+          <h3>Conditioning</h3>
+          <p>Coach-led HIIT, rowing, and sled intervals designed for real endurance.</p>
+        </div>
+        <div class="strip-item">
+          <span class="strip-num">03</span>
+          <h3>Recovery</h3>
+          <p>Mobility labs, yoga flow, and dry sauna access to keep you moving well.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow eyebrow-dark">Memberships</span>
+        <h2>3 Popular Plans</h2>
+        <p>Simple monthly pricing with zero lock-in contracts. Choose the level that fits your training.</p>
+      </div>
+      <div class="grid-3">
+        <div class="plan-card">
+          <h3>Essential</h3>
+          <div class="plan-price">PKR 8,000 <span>/ month</span></div>
+          <ul class="plan-list">
+            <li>Full gym floor &amp; cardio access</li>
+            <li>Locker rooms &amp; showers</li>
+            <li>Introductory movement screen</li>
+            <li>Standard hours (6 AM – 10 PM)</li>
+          </ul>
+          <button class="btn btn-outline-dark" data-open-modal data-plan="Essential (PKR 8,000/mo)">Select Essential</button>
+        </div>
+
+        <div class="plan-card featured">
+          <span class="plan-badge">Most Popular</span>
+          <h3>Pro Access</h3>
+          <div class="plan-price">PKR 13,500 <span>/ month</span></div>
+          <ul class="plan-list">
+            <li>Everything in Essential</li>
+            <li>Unlimited weekly group classes</li>
+            <li>Monthly body composition check</li>
+            <li>Priority class reservation</li>
+          </ul>
+          <button class="btn btn-white" data-open-modal data-plan="Pro Access (PKR 13,500/mo)">Join Pro Access</button>
+        </div>
+
+        <div class="plan-card">
+          <h3>Elite 1-on-1</h3>
+          <div class="plan-price">PKR 25,000 <span>/ month</span></div>
+          <ul class="plan-list">
+            <li>Everything in Pro Access</li>
+            <li>4 personal training sessions/mo</li>
+            <li>Custom nutrition guidance</li>
+            <li>Dry sauna &amp; recovery access</li>
+          </ul>
+          <button class="btn btn-outline-dark" data-open-modal data-plan="Elite 1-on-1 (PKR 25,000/mo)">Select Elite</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container grid-2">
+      <div>
+        <span class="eyebrow">Assessment Tool</span>
+        <h2 style="font-size:clamp(2.2rem,4vw,3.2rem);margin-bottom:14px;">Calculate Your BMI</h2>
+        <p style="color:#a1a1aa;max-width:460px;">Use our quick Body Mass Index calculator as a baseline before selecting your plan or scheduling an onboarding session with a coach.</p>
+      </div>
+      <div class="bmi-panel">
+        <form id="bmiForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bmiHeight">Height (cm)</label>
+              <input type="number" id="bmiHeight" placeholder="e.g., 178" required>
+            </div>
+            <div class="form-group">
+              <label for="bmiWeight">Weight (kg)</label>
+              <input type="number" id="bmiWeight" placeholder="e.g., 75" required>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-white">Calculate BMI</button>
+        </form>
+        <div id="bmiResult" class="bmi-result"></div>
+      </div>
+    </div>
+  </section>
+  <div class="modal-backdrop" id="joinModal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <span class="eyebrow eyebrow-dark">Membership</span>
+      <h2 style="font-size:2rem;margin-bottom:18px;">Start Your Membership</h2>
+      <form id="modalForm" novalidate>
+        <div class="form-group">
+          <label for="modalPlan">Selected Plan</label>
+          <select id="modalPlan">
+            <option value="Essential (PKR 8,000/mo)">Essential (PKR 8,000/mo)</option>
+            <option value="Pro Access (PKR 13,500/mo)">Pro Access (PKR 13,500/mo)</option>
+            <option value="Elite 1-on-1 (PKR 25,000/mo)">Elite 1-on-1 (PKR 25,000/mo)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="modalName">Full Name</label>
+          <input type="text" id="modalName" placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label for="modalEmail">Email Address</label>
+          <input type="email" id="modalEmail" placeholder="you@example.com">
+        </div>
+        <button type="submit" class="btn btn-black" style="width:100%;">Confirm Request</button>
+        <div id="modalSuccess" class="form-success"></div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-bar">
+      <a href="index.html" class="footer-brand">FITZONE</a>
+      <div class="footer-copy">&copy; 2026 FitZone</div>
+    </div>
+  </footer>
+  <button id="backToTop" aria-label="Back to top" title="Back to top">&#8593;</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
